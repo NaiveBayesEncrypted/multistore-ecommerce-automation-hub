@@ -1,4 +1,5 @@
 orders synced: 6
+feed rows synced: 6
 price mismatches:
 - MOUSE-01: $29.99 to $37.99
 low stock:

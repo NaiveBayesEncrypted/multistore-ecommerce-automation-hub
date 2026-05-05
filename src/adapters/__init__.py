@@ -1,0 +1,1 @@
+"""Store feed adapters."""
