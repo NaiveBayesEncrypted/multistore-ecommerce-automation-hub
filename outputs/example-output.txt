@@ -1,0 +1,7 @@
+orders synced: 6
+price mismatches:
+- MOUSE-01: $29.99 to $37.99
+low stock:
+- shopify MOUSE-01: 8 units
+- marketplace MOUSE-01: 6 units
+- wholesale HUB-02: 7 units

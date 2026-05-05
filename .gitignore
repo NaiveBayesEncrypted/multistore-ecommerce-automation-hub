@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+ops.db
+outputs/*.html
+outputs/*.json
+!outputs/example-output.txt
